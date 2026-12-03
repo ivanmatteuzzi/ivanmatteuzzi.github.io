@@ -422,6 +422,10 @@ footer {
 
 @media (max-width: 760px) {
 
+    .card-about {
+    order: -1;
+    }
+
     .site-header {
         padding: 20px;
     }
@@ -478,7 +482,8 @@ footer {
     }
 
     .card-about {
-        grid-column: 1 / -1;
+    grid-column: 1 / -1;
+    grid-row: 1;
     }
 
     .content-panel {
@@ -600,5 +605,9 @@ footer {
     .card-image {
         top: 32px;
         height: 85px;
+    }
+
+    .card-number {
+    display: none;
     }
 }
