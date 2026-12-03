@@ -1,124 +1,187 @@
-
 const panels = {
 
     github: {
         title: "GitHub",
-        intro: "Code, applications and technical experiments.",
+        intro: "Technical skills, tools and technologies used to develop AI applications and software projects.",
         sections: [
             {
-                heading: "Development",
-                text: "A collection of projects developed while learning and working with software development, AI applications and data."
+                heading: "Programming & AI",
+                text: "Python, OpenAI API, Retrieval-Augmented Generation (RAG), LangGraph, machine learning, deep learning, natural language processing, generative AI, prompt engineering and AI application development."
+            },
+            {
+                heading: "Databases",
+                text: "SQL, Neon, PostgreSQL, pgvector and SQLite."
+            },
+            {
+                heading: "Frameworks & Deployment",
+                text: "Streamlit, Next.js, Vercel and Render."
+            },
+            {
+                heading: "Development & Business Tools",
+                text: "GitHub, Postman, SAP and Microsoft Excel."
+            },
+            {
+                heading: "GitHub Profile",
+                text: "Explore my repositories and software development work.",
+                link: {
+                    label: "Visit GitHub",
+                    url: "https://github.com/ivanmatteuzzi"
+                }
             }
         ]
     },
 
     projects: {
         title: "Projects",
-        intro: "Selected projects developed during my AI Engineering journey at Ironhack.",
+        intro: "Selected AI applications developed during the Ironhack AI Engineering Programme and through independent work.",
         sections: [
             {
-                heading: "Travel Advisor",
-                text: "An AI application designed to support travel research and recommendations."
+                heading: "AI Travel Advisor – ROAM",
+                text: "Developed an AI-powered travel-planning application that generates personalised itineraries based on destination, trip duration, interests and budget."
             },
             {
-                heading: "Career Coach",
-                text: "An application exploring how AI can support career research and professional development."
+                heading: "AI-Powered Career Coach",
+                text: "Built an AI application for CV analysis, job-fit assessment, career guidance and interview preparation."
             },
             {
-                heading: "Video Knowledge Assistant",
-                text: "An application that works with video content to make information easier to retrieve and use."
+                heading: "AI Video Knowledge Assistant",
+                text: "Developed a Retrieval-Augmented Generation application that allows users to query knowledge extracted from curated YouTube videos covering wellbeing, health and physical activity."
             },
             {
                 heading: "Swimming Training Assistant",
-                text: "An ongoing project focused on swimming training, technical knowledge and workout development."
+                text: "Ongoing personal project to develop an AI application that generates swimming workouts using scientific, institutional and federation sources, structured training models and source-grounded retrieval."
+            },
+            {
+                heading: "Technical Contribution",
+                text: "Personally implemented the end-to-end technical development of the three Ironhack projects, including frontend, backend, database integration, AI functionality, testing and deployment."
             }
         ]
     },
 
     swimming: {
         title: "Swimming",
-        intro: "Competitive swimming, coaching and training programme development.",
+        intro: "Competitive swimming coaching, athlete development and training programme planning.",
         image: "images/riccione-piscina.jpg",
         imageAlt: "Competitive swimming pool at the Stadio del Nuoto in Riccione, Italy.",
         sections: [
             {
-                heading: "SSKC Poseidon Aschaffenburg | 2025–2026",
-                text: "Head Coach – First Team. Responsible for a group of 20 athletes born between 2008 and 2010.",
+                heading: "SSKC Poseidon Aschaffenburg | September 2025 – July 2026",
+                text: "Swimming Coach – First Team. Responsible for the development and performance planning of 20 competitive swimmers born between 2008 and 2010.",
                 bullets: [
-                    "Seasonal training planning and programme development.",
-                    "Organisation of training camps, competitions, travel and accommodation.",
-                    "Coordination with athletes' families and team officials.",
-                    "Two silver medals at South German Championships.",
-                    "Fifth place in the 50 m breaststroke final at the German Junior Championships."
+                    "Planned seasonal preparation, training periodisation and individual athlete progression.",
+                    "Designed and delivered five weekly pool sessions and two dryland sessions.",
+                    "Prepared athletes for regional and national competitions.",
+                    "Organised training camps, competition travel and athlete supervision, coordinating with parents and the club.",
+                    "Athletes achieved two silver medals at the Süddeutsche Meisterschaften (50 m freestyle and 50 m butterfly).",
+                    "Fifth place in the 50 m breaststroke final at the Deutsche Jugendmeisterschaften and participation in the Deutsche Kurzbahnmeisterschaften."
                 ]
             },
             {
-                heading: "SC Wiesbaden | 2024–2025",
-                text: "Assistant Coach – First Team, with responsibility for dryland training and group sessions for 29 young athletes."
+                heading: "SC Wiesbaden 1911 | October 2024 – August 2025",
+                text: "Swimming Coach – Junior Development. Directed the technical and athletic development of 29 junior swimmers, overseeing training progression and competition preparation.",
+                bullets: [
+                    "Coordinated competition preparation and maintained direct communication with parents on competitions and day-to-day organisation.",
+                    "Approximately half of the group qualified for and competed in the regional long-course championships, the highest competition level for their age group.",
+                    "Assistant Coach of the First Team, with responsibility for the dryland training programme."
+                ]
             },
             {
-                heading: "Qualifications",
-                text: "FIN swimming instructor and coach qualifications, levels 1, 2 and 3. FIF Calisthenics Coach Level II. DLRG Silber and first aid."
+                heading: "Nuova Sportiva | September 2018 – March 2023",
+                text: "Swimming Instructor – Part-time. Taught children from the age of three, developing water confidence, aquatic skills and the fundamentals of all four swimming strokes.",
+                bullets: [
+                    "Worked on swimming technique, starts and turns within a structured pathway oriented towards competitive swimming.",
+                    "Also delivered swimming lessons for adults.",
+                    "Part-time role alongside full-time professional employment, approximately four fixed hours per week, with additional cover as required."
+                ]
             }
         ]
     },
 
     procurement: {
         title: "Procurement",
-        intro: "Procurement, supplier management, material planning and project coordination.",
+        intro: "Experience across international procurement, supplier management, material planning, commercial projects and business analysis.",
         sections: [
             {
-                heading: "Lamborghini | 2022–2023",
-                text: "Buyer / Project Buyer – Marketing. Managed sourcing activities and tender processes, acting as the point of contact between suppliers and internal business units.",
+                heading: "Lamborghini | May 2022 – March 2023",
+                text: "Buyer – Marketing. Led procurement projects and competitive tender processes across Marketing, Communications, Creative Production, Website Maintenance and Visitor Services.",
                 bullets: [
-                    "Supplier database management and NDA coordination.",
-                    "Collection and analysis of business requirements.",
-                    "Supplier negotiations and tender presentations.",
-                    "Managed a maintenance-site tender worth approximately €6 million, achieving 1.5% savings against the previous contract."
+                    "Managed tender activities end to end, acting as the primary contact between suppliers and internal Business Units.",
+                    "Defined business requirements, coordinated specifications and managed commercial evaluations through to contract handover.",
+                    "Led supplier negotiations on commercial terms, pricing structures and service conditions.",
+                    "Directed a €6 million site-maintenance tender, securing 1.5% savings against the previous contract through a like-for-like comparison of staffing and service hours.",
+                    "Coordinated the final contract handover to the Legal department."
                 ]
             },
             {
-                heading: "Caterpillar | 2018–2021",
-                text: "Material Planner & Buyer. Managed approximately 100 suppliers, material planning and purchasing activities.",
+                heading: "Caterpillar | December 2018 – January 2021",
+                text: "Material Planner & Buyer. Managed approximately 100 international suppliers across component categories, purchase orders and delivery performance.",
                 bullets: [
-                    "MRP planning and material availability monitoring.",
-                    "Production coverage planning over a 2–3 month horizon.",
-                    "RFQ and MOQ management.",
-                    "Shortage analysis and purchasing decisions.",
-                    "Supplier and quality-related follow-up."
+                    "Used MRP requirements and production forecasts to determine material needs, priorities and purchasing actions.",
+                    "Monitored material availability and planned production coverage over a two-to-three-month horizon.",
+                    "Managed shortages and critical delivery delays, negotiating adjustments to dates, quantities and shipping arrangements to protect production continuity.",
+                    "Managed RFQs and negotiations for new components, tooling, prototypes and minimum order quantity agreements.",
+                    "Handled non-conformity processes, corrective actions and periodic internal process audits."
                 ]
             },
             {
-                heading: "KBC Bank | 2016–2018",
-                text: "Collateral Management Officer. Managed collateral activities across counterparties, daily checks and monthly P&L closing activities."
+                heading: "KBC Bank | March 2016 – April 2018",
+                text: "Collateral Management Officer. Monitored daily collateral requirements and counterparty positions using internal risk management systems.",
+                bullets: [
+                    "Reviewed collateral movements for eligibility and operational readiness.",
+                    "Supported collateral posting and collection.",
+                    "Contributed to monthly client closings, P&L reporting and financial performance checks."
+                ]
+            },
+            {
+                heading: "PUMA | April 2023 – September 2024",
+                text: "Business & Retail Analyst – Retail Planning. Analysed retail sales performance, stock levels and product availability across European full-price stores.",
+                bullets: [
+                    "Identified trends in sales, inventory and product availability to support commercial planning decisions.",
+                    "Translated sales and inventory data into actionable insights for Buyers and commercial stakeholders.",
+                    "Contributed to retail planning activities through operational and business analysis."
+                ]
             }
         ]
     },
 
     about: {
         title: "About Me",
-        intro: "A professional background across finance, industry, procurement, sport and technology.",
+        intro: "A professional background combining international procurement, competitive sport and AI engineering.",
         image: "images/pianura-padana.jpg",
         imageAlt: "Emilian countryside in the Po Valley.",
         sections: [
             {
-                heading: "Background",
-                text: "I studied Sociology and Public Administration at the University of Bologna. My professional experience has taken me through banking, manufacturing, automotive, retail and competitive sport."
+                heading: "Professional Profile",
+                text: "I enjoy working with people, taking on new challenges and turning ideas into something tangible. Throughout my career, I have worked across different fields, from international procurement and competitive sports to AI engineering, always bringing curiosity, organisation and a practical approach to my work. I like learning new things and building on the knowledge and experience I already have. I value clear communication, purposeful discussions and a focus on getting things done. I am comfortable taking responsibility, bringing people together and seeing things through, with care and attention to detail."
             },
             {
-                heading: "Professional approach",
-                text: "I value organisation, clear responsibilities, analytical thinking and practical problem-solving. I enjoy working on projects with defined objectives, coordinating resources and bringing activities to completion."
+                heading: "Core Competencies",
+                text: "Procurement & Supplier Management · Commercial Negotiation & Tender Management · Material Planning & Purchasing · Project & Stakeholder Coordination · Business Analysis · Data Analysis & Reporting · Process Auditing & Problem Solving · Competitive Swimming Coaching · AI Application Development."
             },
             {
                 heading: "Education",
-                text: "Master's Degree in Public Administration – University of Bologna, 2015. Bachelor's Degree in Sociology, 2013. AI Engineering – Ironhack, 2026."
+                bullets: [
+                    "AI Engineering Programme – Ironhack | September–November 2026 | 400+ hours.",
+                    "Master’s Degree in Public Administration (LM-63) – University of Bologna, Italy | 2015.",
+                    "Bachelor’s Degree in Sociology (L-40) – University of Bologna, Italy | 2013.",
+                    "Intensive German Language Course – Inlingua Munich, Germany | February–June 2021."
+                ]
+            },
+            {
+                heading: "Certifications",
+                bullets: [
+                    "Ironhack – Certificate of Completion: Artificial Intelligence Course | 17 November 2026.",
+                    "FIN – Swimming Instructor (Level 1), Assistant Swimming Coach (Level 2) and Swimming Coach (Level 3).",
+                    "FIF – Calisthenics Coach, Level II.",
+                    "DLRG – German Lifesaving Certificate, Silver; First Aid Certificate. Both renewed in March 2026."
+                ]
             },
             {
                 heading: "Languages",
-                text: "Italian – Native. English – C1. German – approximately B2."
+                text: "Italian – Native · English – C1 · German – Professional Working Proficiency."
             },
             {
-                heading: "Contact details",
+                heading: "Contact Details",
                 contacts: true
             }
         ]
@@ -138,6 +201,10 @@ cards.forEach(card => {
 
         const panelName = card.dataset.panel;
         const selectedPanel = panels[panelName];
+
+        if (!selectedPanel) {
+            return;
+        }
 
         let html = `
             <h2>${selectedPanel.title}</h2>
@@ -179,12 +246,22 @@ cards.forEach(card => {
                                 +39 349 216 3626
                             </a>
                         </li>
+                        <li>
+                            LinkedIn:
+                            <a href="https://linkedin.com/in/ivan-matteuzzi"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                linkedin.com/in/ivan-matteuzzi
+                            </a>
+                        </li>
                     </ul>
                 `;
                 return;
             }
 
-            html += `<p>${section.text}</p>`;
+            if (section.text) {
+                html += `<p>${section.text}</p>`;
+            }
 
             if (section.bullets) {
                 html += "<ul>";
@@ -194,6 +271,18 @@ cards.forEach(card => {
                 });
 
                 html += "</ul>";
+            }
+
+            if (section.link) {
+                html += `
+                    <p>
+                        <a href="${section.link.url}"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            ${section.link.label}
+                        </a>
+                    </p>
+                `;
             }
 
         });
@@ -215,3 +304,4 @@ cards.forEach(card => {
 closePanel.addEventListener("click", () => {
     contentPanel.classList.remove("active");
 });
+
