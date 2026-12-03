@@ -685,3 +685,51 @@ footer {
         grid-column: 1;
     }
 }
+
+/* DEFINITIVE MOBILE LAYOUT */
+
+@media (max-width: 760px) {
+
+    .portfolio-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "about about"
+            "procurement swimming"
+            "projects github";
+        grid-auto-flow: row;
+    }
+
+    .card-about {
+        grid-area: about !important;
+    }
+
+    .card-procurement {
+        grid-area: procurement !important;
+    }
+
+    .card-swimming {
+        grid-area: swimming !important;
+    }
+
+    .card-projects {
+        grid-area: projects !important;
+    }
+
+    .card-github {
+        grid-area: github !important;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "about"
+            "procurement"
+            "swimming"
+            "projects"
+            "github";
+    }
+}
