@@ -618,14 +618,70 @@ footer {
     display: none !important;
 }
 
+/* FINAL MOBILE CARD ORDER */
+
 @media (max-width: 760px) {
+
     .portfolio-grid {
         display: grid;
     }
 
     .card-about {
-        grid-row: 1 !important;
-        grid-column: 1 / -1 !important;
-        order: -1;
+        grid-row: 1;
+        grid-column: 1 / -1;
+    }
+
+    .card-procurement {
+        grid-row: 2;
+        grid-column: 1;
+    }
+
+    .card-swimming {
+        grid-row: 2;
+        grid-column: 2;
+    }
+
+    .card-projects {
+        grid-row: 3;
+        grid-column: 1;
+    }
+
+    .card-github {
+        grid-row: 3;
+        grid-column: 2;
+    }
+}
+
+/* SINGLE COLUMN ON VERY SMALL SCREENS */
+
+@media (max-width: 420px) {
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card-about {
+        grid-row: 1;
+        grid-column: 1 !important;
+    }
+
+    .card-procurement {
+        grid-row: 2;
+        grid-column: 1;
+    }
+
+    .card-swimming {
+        grid-row: 3;
+        grid-column: 1;
+    }
+
+    .card-projects {
+        grid-row: 4;
+        grid-column: 1;
+    }
+
+    .card-github {
+        grid-row: 5;
+        grid-column: 1;
     }
 }
