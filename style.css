@@ -611,3 +611,21 @@ footer {
     display: none;
     }
 }
+
+/* FINAL FIX: CARD NUMBERS AND MOBILE ORDER */
+
+.card-number {
+    display: none !important;
+}
+
+@media (max-width: 760px) {
+    .portfolio-grid {
+        display: grid;
+    }
+
+    .card-about {
+        grid-row: 1 !important;
+        grid-column: 1 / -1 !important;
+        order: -1;
+    }
+}
