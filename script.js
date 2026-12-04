@@ -37,23 +37,31 @@ const panels = {
         sections: [
             {
                 heading: "AI Travel Advisor – ROAM",
-                text: "Developed an AI-powered travel-planning application that generates personalised itineraries based on destination, trip duration, interests and budget."
+                text: "Developed an AI-powered travel-planning application that generates personalised itineraries based on destination, trip duration, interests and budget.",
+                link: {
+                    label: "Try the application",
+                    url: "https://ai-travel-advisor-frontend.vercel.app/"
+                }
             },
             {
                 heading: "AI-Powered Career Coach",
-                text: "Built an AI application for CV analysis, job-fit assessment, career guidance and interview preparation."
+                text: "Built an AI application for CV analysis, job-fit assessment, career guidance and interview preparation.",
+                link: {
+                    label: "Try the application",
+                    url: "https://ai-powered-career-coach-six.vercel.app/"
+                }
             },
             {
                 heading: "AI Video Knowledge Assistant",
-                text: "Developed a Retrieval-Augmented Generation application that allows users to query knowledge extracted from curated YouTube videos covering wellbeing, health and physical activity."
+                text: "Developed a Retrieval-Augmented Generation application that allows users to query knowledge extracted from curated YouTube videos covering wellbeing, health and physical activity.",
+                link: {
+                    label: "Try the application",
+                    url: "https://ai-video-knowledge-assistant.vercel.app/"
+                }
             },
             {
                 heading: "Swimming Training Assistant",
-                text: "Ongoing personal project to develop an AI application that generates swimming workouts using scientific, institutional and federation sources, structured training models and source-grounded retrieval."
-            },
-            {
-                heading: "Technical Contribution",
-                text: "Personally implemented the end-to-end technical development of the three Ironhack projects, including frontend, backend, database integration, AI functionality, testing and deployment."
+                text: "A large-scale, long-term personal project currently under active development. Its goal is to build an AI application capable of generating swimming workouts based on scientific, institutional and federation sources, structured training models and source-grounded retrieval. The project involves developing a comprehensive knowledge base, implementing specialised retrieval mechanisms and integrating multiple technical components into a reliable and evidence-based training support system."
             }
         ]
     },
@@ -146,7 +154,7 @@ const panels = {
 
     about: {
         title: "About Me",
-        intro: "A professional background combining international procurement, competitive sport and AI engineering.",
+        intro: "A professional background combining international procurement, competitive sport and AI engineering. Originally from the Po Valley, between Bologna and Ferrara in northern Italy.",
         image: "images/pianura-padana.jpg",
         imageAlt: "Emilian countryside in the Po Valley.",
         sections: [
@@ -304,4 +312,3 @@ cards.forEach(card => {
 closePanel.addEventListener("click", () => {
     contentPanel.classList.remove("active");
 });
-
